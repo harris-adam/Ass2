@@ -1,5 +1,4 @@
-Names: Harrispython -m unittest discover -v
-
+Names: Harris Adam
 1. O(n), because it loops n times and each random number takes constant time.
 
 2. O(t*n + n log n), where n is the list size and t is the number of trials, because the linear searches cost t*n and the one sort costs n log n.
