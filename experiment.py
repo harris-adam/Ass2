@@ -1,7 +1,7 @@
 # experiment.py
 # Run time trials of searching algorithms
 # Starter Code from CSC 210
-# Modified by: [Harris Adam]
+# Modified by: Harris Adam!
 
 from random import randint
 from search import linear_search, binary_search
