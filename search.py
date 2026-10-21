@@ -1,7 +1,8 @@
 # search.py
 # Implementations of simple searching algorithms
 # Starter Code from CSC 210
-# Modified by: [Harris Adam]
+# Modified by: Harris Adam
+# Source: Google search engine, CSC tutor 
 
 # This version of linear search looks for
 # *key* in *lst* and returns a boolean (True or False)
